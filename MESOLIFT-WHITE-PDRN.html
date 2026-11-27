@@ -3,6 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MESOLIFT WHITE PDRN HA Skin Booster by Biocosmo."
+    />
+    <title>MESOLIFT WHITE PDRN HA Skin Booster | Biocosmo</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="matrials/logo/biocosmo-icon-b.svg"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
@@ -14,132 +31,168 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
     <link rel="stylesheet" href="./MESOLIFT-WHITE-PDRN.css" />
-    <title>MESOLIFT WHITE PDRN</title>
   </head>
+
   <body>
-    <header class="col-12">
-      <div class="container d-flex justify-content-center align-items-center">
-        <div class="logo">
+    <!-- ================= HEADER ================= -->
+    <header class="site-header">
+      <div class="container d-flex align-items-center">
+        <a href="index.html#home" class="brand">
           <img
-            src="./matrials/logo/12292024125142677145dee8449.png"
-            alt="Logo"
+            src="./matrials/logo/biocosmo-icon-b.svg"
+            alt="Biocosmo logo"
             class="logo-pic"
           />
+          <div class="name">
+            <span class="brand-name">Biocosmo</span>
+            <span class="brand-tag">SKIN CARE</span>
+          </div>
+        </a>
+
+        <nav class="desktop-nav ms-auto d-none d-lg-flex">
+          <a href="index.html#home">Home</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#contact">Contact Us</a>
+        </nav>
+
+        <button
+          class="menu-btn ms-auto d-lg-none"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#menu"
+          aria-label="Open menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- ================= MOBILE MENU ================= -->
+    <div
+      class="offcanvas offcanvas-start offcanvas-menu"
+      tabindex="-1"
+      id="menu"
+      aria-label="Menu"
+    >
+      <div class="offcanvas-header">
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="mobile-nav d-flex flex-column">
+          <a href="index.html#home">Home</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#contact">Contact Us</a>
         </div>
-        <div class="name">
-          <h1>Biocosmo</h1>
-          <h3>SKIN CARE</h3>
+      </div>
+    </div>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 class="hero-title">
+            <span class="hero-main">Mesolift White</span>
+            <span class="hero-line">PDRN HA Skin Booster</span>
+          </h1>
+
+          <ul class="chips">
+            <li><i class="fa-solid fa-droplet"></i> Moisturizing</li>
+            <li><i class="fa-solid fa-arrow-up-long"></i> Lifting</li>
+            <li><i class="fa-regular fa-sun"></i> Whitening</li>
+          </ul>
+
+          <a
+            href="https://wa.me/966540614846"
+            class="hero-btn"
+            target="_blank"
+            rel="noopener"
+          >
+            <i class="fa-brands fa-whatsapp"></i> Inquire on WhatsApp
+          </a>
         </div>
 
-        <nav class="ms-auto d-none d-lg-flex gap-4">
-          <a href="./index.html">Home</a>
-          <a href="./index.html">About</a>
-          <a href="./index.html">Contact Us</a>
-        </nav>
-        <i
-          data-bs-toggle="offcanvas"
-          data-bs-target="#offcanvasExample"
-          class="fa-solid fa-bars ms-auto d-lg-none"
-          style="color: #d77b82"
-        ></i>
-      </div>
-      <!-- ------------------------offcanvas---------------------------- -->
-      <div
-        class="offcanvas offcanvas-start bg-danger-subtle"
-        tabindex="-1"
-        id="offcanvasExample"
-        aria-labelledby="offcanvasExampleLabel"
-      >
-        <div class="offcanvas-header">
-          <button
-            type="button"
-            class="btn-close"
-            data-bs-dismiss="offcanvas"
-            aria-label="Close"
-          ></button>
-        </div>
-        <div class="offcanvas-body">
-          <div>
-            <div class="logo">
-              <img
-                src="./matrials/logo/12292024125142677145dee8449.png"
-                alt="Logo"
-                class="logo-pic"
-              />
-            </div>
-            <div class="name">
-              <h1>Biocosmo</h1>
-              <h3>SKIN CARE</h3>
-            </div>
-          </div>
-          <hr />
-          <div>
-            <div class="offcanvas-content d-flex flex-column a-offcanvas-style">
-              <a href="./index.html">Home</a>
-              <hr />
-              <a href="./index.html">About</a>
-              <hr />
-              <a href="./index.html">Contact Us</a>
-            </div>
-          </div>
+        <div class="hero-img">
+          <img
+            src="./matrials/products/mesolift pdrn.png"
+            alt="MESOLIFT WHITE PDRN HA Skin Booster"
+          />
         </div>
       </div>
-      <!-- ------------------------end-offcanvas------------------------------- -->
-    </header>
-    <section class="hero-section">
+    </section>
+
+    <!-- ================= MAIN INGREDIENTS ================= -->
+    <section class="block">
       <div class="container">
-        <div class="head d-flex justify-content-center">
-          <h2>MESOLIFT WHITE PDRN HA SKIN BOOSTER</h2>
+        <h2 class="section-title">Main Ingredients</h2>
+
+        <div class="dose-grid">
+          <div class="dose">
+            <span class="dose-value">15 mg</span>
+            <span class="dose-name">Non crosslinked Hyaluronic acid</span>
+          </div>
+          <div class="dose">
+            <span class="dose-value">10 mg</span>
+            <span class="dose-name">PDRN</span>
+          </div>
+          <div class="dose">
+            <!-- تأكد من الجرعة: الأصل كان مكتوب "Smg" -->
+            <span class="dose-value">5 mg</span>
+            <span class="dose-name">Niacinamide</span>
+          </div>
+          <div class="dose">
+            <span class="dose-value">10 mg</span>
+            <span class="dose-name">Tranexamic acid</span>
+          </div>
         </div>
-        <div
-          class="group d-flex flex-column justify-content-center align-items-center gap-4 flex-lg-row"
-        >
-          <div class="text d-flex flex-column gap-4">
-            <h5>MESOLIFT WHITE PDRN HA SKIN BOOSTER</h5>
-            <h6>Main Ingredients</h6>
-            <p>
-              Non crosslinked Hyaluronic acid 15 mg
-              <br />
-              PDRN 10 mg
-              <br />
-              Niacenamide Smg
-              <br />
-              Tranexamic acid 10 mg
-            </p>
-            <h6>Collagen Regenesis</h6>
-            <p>
-              Hyaluronic acid one of the powerful collagen stimulant worldwide
-              <br />
-              PDRN(POLYDIOXYRIBONUCLEIC ACID):DNA fragment acts as powerful
-              anti-inflamotory,fibroblast stimulant,
-              <br />
-              endothelial cells stimulant so very effective as cell regeneration
-              and microcirculation stimulant
-              <br />
-              Skin Moisturizing, Smoothing, Lifting, Plumbness
-              <br />
-              This is the main role of Hyaluronic acid and PDRN
-              <br />
-              Skin Whitening, Unifying, Anti Hyperpigmentation Effect
-              <br />
-              Because of containing two of the most strongest whitening agent
-              Niacenamide and tranexamic acid
-            </p>
+      </div>
+    </section>
+
+    <!-- ================= COLLAGEN REGENESIS ================= -->
+    <section class="block pt-0">
+      <div class="container">
+        <h2 class="section-title">Collagen Regenesis</h2>
+
+        <div class="benefit-grid">
+          <div class="benefit">
+            <span class="card-icon"><i class="fa-solid fa-droplet"></i></span>
+            <div>
+              <h3>Hyaluronic Acid</h3>
+              <p>One of the powerful collagen stimulant worldwide.</p>
+            </div>
           </div>
-          <div class="product">
-            <img src="./matrials/products/mesolift pdrn.png" alt="" />
-          </div>
-          <div
-            class="imgs d-flex flex-column gap-2 justify-content-center align-items-center"
-          >
-            <img src="./matrials/pics/pdrn-girl.png" alt="" />
-            <div
-              class="content d-flex flex-column gap-2 justify-content-center align-items-center"
-            >
-              <img src="./matrials/pics/pdrn-girl-2.png" alt="" />
+
+          <div class="benefit">
+            <span class="card-icon"><i class="fa-solid fa-dna"></i></span>
+            <div>
+              <h3>PDRN (Polydioxyribonucleic Acid)</h3>
               <p>
-                Shift your age's Clock bac Restore your youth Renew your skin
-                totally
+                DNA fragment acts as powerful anti-inflammatory, fibroblast
+                stimulant, endothelial cells stimulant so very effective as cell
+                regeneration and microcirculation stimulant.
+              </p>
+            </div>
+          </div>
+
+          <div class="benefit">
+            <span class="card-icon"><i class="fa-solid fa-spa"></i></span>
+            <div>
+              <h3>Skin Moisturizing, Smoothing, Lifting, Plumpness</h3>
+              <p>This is the main role of Hyaluronic acid and PDRN.</p>
+            </div>
+          </div>
+
+          <div class="benefit">
+            <span class="card-icon"><i class="fa-regular fa-sun"></i></span>
+            <div>
+              <h3>Skin Whitening, Unifying, Anti Hyperpigmentation Effect</h3>
+              <p>
+                Because of containing two of the most strongest whitening agent
+                Niacinamide and tranexamic acid.
               </p>
             </div>
           </div>
@@ -147,56 +200,94 @@
       </div>
     </section>
 
-    <section class="result">
-      <div
-        class="container d-flex flex-column justify-content-center align-items-center flex-md-row gap-3"
-      >
-        <div
-          class="text d-flex flex-column justify-content-center align-items-center"
-        >
-          <h3>RESULTS</h3>
-          <p>
-            The optimum results of MESOLIFT WHITE PDRN HA SKIN BOOSTER achieved
-            by using three sessions, 3 to 4 weeks apart, but after one week of
-            first session the patient will notice obvious great difference.
-          </p>
-        </div>
-        <div class="img">
-          <img src="./matrials/pics/old-lady.png" alt="" />
+    <!-- ================= SHOWCASE ================= -->
+    <section class="block pt-0">
+      <div class="container">
+        <div class="showcase">
+          <img
+            src="./matrials/pics/pdrn-girl.png"
+            alt="MESOLIFT WHITE PDRN"
+            loading="lazy"
+          />
+          <img
+            src="./matrials/pics/pdrn-girl-2.png"
+            alt="MESOLIFT WHITE PDRN"
+            loading="lazy"
+          />
+          <div class="quote">
+            <span>Shift your age's clock back</span>
+            <span>Restore your youth</span>
+            <span>Renew your skin totally</span>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- ================= RESULTS ================= -->
+    <section class="results block">
+      <div class="container">
+        <h2 class="section-title">Results</h2>
+
+        <div class="results-row">
+          <div class="info-card">
+            <p>
+              The optimum results of MESOLIFT WHITE PDRN HA SKIN BOOSTER are
+              achieved by using three sessions, 3 to 4 weeks apart, but after
+              one week of the first session the patient will notice an obvious,
+              great difference.
+            </p>
+
+            <div class="stats">
+              <div class="stat"><strong>3</strong><span>Sessions</span></div>
+              <div class="stat">
+                <strong>3 - 4</strong><span>Weeks apart</span>
+              </div>
+              <div class="stat">
+                <strong>1 week</strong><span>to notice a difference</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="side-img">
+            <img
+              src="./matrials/pics/old-lady.png"
+              alt="MESOLIFT WHITE PDRN results"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHATSAPP =================
     <a
       href="https://wa.me/966540614846"
       class="whatsapp-btn"
       target="_blank"
+      rel="noopener"
       aria-label="Contact us on WhatsApp"
     >
       <i class="fa-brands fa-whatsapp"></i>
-    </a>
+    </a> -->
 
+    <!-- ================= FOOTER ================= -->
     <footer>
       <div class="container footer-content">
         <div class="footer-brand">
-          <img
-            src="./matrials/logo/12292024125142677145dee8449.png"
-            alt="Biocosmo"
-          />
-
+          <img src="./matrials/logo/biocosmo-icon-b.svg" alt="Biocosmo" />
           <span>Biocosmo Skin Care</span>
         </div>
 
         <div class="footer-links d-none d-md-flex">
-          <a href="index.html">Home</a>
-          <a href="index.html">About Us</a>
-          <a href="index.html">Contact Us</a>
+          <a href="index.html#home">Home</a>
+          <a href="index.html#about">About Us</a>
+          <a href="index.html#contact">Contact Us</a>
         </div>
 
         <div class="social-links">
-          <a href="#" aria-label="Facebook">
-            <i class="fa-brands fa-facebook"></i>
-          </a>
+          <a href="#" aria-label="Facebook"
+            ><i class="fa-brands fa-facebook"></i
+          ></a>
         </div>
       </div>
     </footer>

@@ -1,5 +1,18 @@
-@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+/* =========================================================
+   THEME  -  ألوان كرتونة Mesolift White (غيّر الألوان من هنا بس)
+========================================================= */
+:root {
+  --deep: #0a1a4a; /* كحلي غامق: الهيدر والفوتر */
+  --primary: #1c4fd8; /* الأزرق الملكي بتاع الكرتونة */
+  --secondary: #0e2f9c; /* أزرق غامق */
+  --light: #3d8bff; /* أزرق فاتح (لمعة الكرتونة) */
+  --accent: #e29a5f; /* نحاسي غطا الفيال */
+  --soft: #f3f7ff; /* خلفية الصفحة */
+  --tint: #e2ebff; /* خلفية الأيقونات */
+  --line: #cddcf9; /* خطوط فاصلة */
+  --text: #22304f;
+  --font-title: "Playfair Display", serif;
+}
 
 * {
   padding: 0;
@@ -7,281 +20,444 @@
   box-sizing: border-box;
 }
 
-.logo-pic {
-  width: 75px;
-}
-header {
-  background-color: #2e0f16;
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background-color: #fff9f7;
+  background-color: var(--soft);
+  color: var(--text);
+  font-family: "Montserrat", sans-serif;
+}
+
+.block {
+  padding: 35px 0;
+}
+
+/* =========================================================
+   Header
+========================================================= */
+.site-header {
+  background-color: var(--deep);
+  border-bottom: 3px solid var(--accent);
+  padding: 8px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo-pic {
+  width: 50px;
 }
 
 .name {
-  width: auto;
-  font-size: 16px;
   display: flex;
   flex-direction: column;
-  gap: 0;
-  color: rgb(245, 118, 118);
-
-  h1 {
-    font-family: "Playfair Display", serif;
-    font-size: 28px;
-    font-weight: 600;
-  }
-
-  h3 {
-    font-size: 18px;
-    font-weight: 500;
-  }
+  line-height: 1.2;
 }
 
-nav {
-  font-family: "Montserrat", sans-serif;
-  a {
-    text-decoration: none;
-    color: #d77b82;
-  }
-
-  a:hover {
-    text-decoration: underline;
-    color: #f3616e;
-  }
+.brand-name {
+  font-family: var(--font-title);
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
 }
 
-.a-offcanvas-style {
-  font-family: "Montserrat", sans-serif;
-  a {
-    text-decoration: none;
-    color: #d77b82;
-  }
-
-  a:hover {
-    text-decoration: underline;
-    color: #f3616e;
-  }
+.brand-tag {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: var(--accent);
 }
 
-/* =========================
-   PRODUCT PAGE
-========================= */
-
-.product-page {
-  min-height: 100vh;
-  padding: 50px 0;
+.desktop-nav {
+  gap: 30px;
 }
 
-/* =========================
-   HEADER
-========================= */
-
-.product-header {
-  margin-bottom: 80px;
-}
-
-.product-header h1 {
-  color: white;
-  font-family: "Montserrat", sans-serif;
-  font-size: 32px;
-  margin-bottom: 15px;
-  color: rgb(245, 118, 118);
-}
-
-.product-header p {
-  color: white;
-  font-size: 16px;
-  color: rgb(245, 118, 118);
-}
-
-/* =========================
-   PRODUCT SECTION
-========================= */
-
-.product-section {
-  display: grid;
-  grid-template-columns: 2fr 0.8fr 0.7fr;
-  align-items: center;
-  gap: 35px;
-
-  margin-bottom: 80px;
-}
-
-/* =========================
-   INFO CARD
-========================= */
-
-.info-card {
-  background-color: #fff4ed;
-  padding: 20px;
-  border-radius: 9px;
-  min-height: 300px;
-}
-
-.info-card h2 {
-  color: #e75f76;
-  font-size: 17px;
-  font-weight: 700;
-  margin-bottom: 20px;
-}
-
-.info-card h3 {
+.desktop-nav a {
+  color: #dbe6ff;
+  text-decoration: none;
   font-size: 14px;
-  margin-bottom: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.desktop-nav a:hover {
+  color: var(--accent);
+}
+
+.menu-btn {
+  background: none;
+  border: 0;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.offcanvas-menu {
+  background-color: var(--soft);
+}
+
+.mobile-nav a {
+  padding: 15px 5px;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid var(--tint);
+}
+
+.mobile-nav a:hover {
+  color: var(--secondary);
+}
+
+/* =========================================================
+   Hero  (أزرق ملكي + لمعة قمر)
+========================================================= */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    var(--secondary) 0%,
+    var(--primary) 60%,
+    var(--light) 100%
+  );
+  color: #fff;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at 85% 18%,
+      rgba(255, 255, 255, 0.3) 0,
+      rgba(255, 255, 255, 0) 32%
+    ),
+    linear-gradient(115deg, rgba(255, 255, 255, 0.08) 0 26%, transparent 26%);
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding-top: 45px;
+  padding-bottom: 45px;
+  text-align: center;
+}
+
+.hero-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.hero-main {
+  font-family: var(--font-title);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hero-line {
+  color: var(--accent);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  margin-top: 8px;
+}
+
+.hero-sub {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #dbe6ff;
+  margin-bottom: 22px;
+}
+
+.chips {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.chips li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.chips i {
+  color: var(--accent);
+}
+
+.hero-btn {
+  display: inline-block;
+  background-color: #fff;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 12px 26px;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background-color: var(--accent);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.hero-img {
+  width: min(100%, 280px);
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.hero-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* =========================================================
+   Cards
+========================================================= */
+.info-card {
+  height: 100%;
+  background-color: #fff;
+  border-radius: 16px;
+  border-top: 4px solid var(--primary);
+  padding: 22px;
+  box-shadow: 0 6px 24px rgba(28, 79, 216, 0.1);
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-title);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 14px;
+}
+
+.card-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--tint);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  font-size: 16px;
 }
 
 .info-card p {
-  font-size: 13px;
-  line-height: 1.7;
+  font-size: 14px;
+  line-height: 1.85;
+  margin-bottom: 12px;
 }
 
-/* =========================
-   IMAGES
-========================= */
+.info-card p:last-child {
+  margin-bottom: 0;
+}
 
-.product-image img,
-.side-image img {
+/* Layout rows */
+.feature-row,
+.ing-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 25px;
+}
+
+.side-img {
   width: 100%;
+  max-width: 340px;
+  margin: 0 auto;
+}
+
+.side-img img {
   display: block;
-  object-fit: cover;
-}
-
-.product-image img {
-  border-radius: 7px;
-}
-
-.side-image img {
+  width: 100%;
+  height: auto;
   border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(10, 26, 74, 0.2);
 }
 
-.girl-2 {
-  width: 200px;
-  margin-bottom: 30px;
+.ing-img {
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 6px 24px rgba(28, 79, 216, 0.1);
 }
-/* =========================
-   SECOND SECTION
-========================= */
 
-.second {
-  grid-template-columns: 1.5fr 0.7fr;
+.ing-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Ingredients list */
+.info-card .ing-intro {
+  color: #5d6b8a;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.ingredients {
+  list-style: none;
+  counter-reset: ing;
+  margin-bottom: 22px;
+}
+
+.ingredients li {
+  display: flex;
+  align-items: center;
   justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px dashed var(--line);
+  font-size: 14px;
 }
 
-.second-image {
-  max-width: 270px;
+.ing-name {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
 }
 
-/* =========================
-   TABLET
-========================= */
-
-@media (max-width: 991px) {
-  .product-page {
-    padding: 40px 20px;
-  }
-
-  .product-header {
-    margin-bottom: 50px;
-  }
-
-  .product-section {
-    grid-template-columns: 1.5fr 0.8fr;
-    gap: 25px;
-  }
-
-  .side-image {
-    display: none;
-  }
+.ing-name::before {
+  counter-increment: ing;
+  content: counter(ing);
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background-color: var(--tint);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  font-weight: 700;
 }
 
-/* =========================
-   MOBILE
-========================= */
-
-@media (max-width: 575px) {
-  .product-header h1 {
-    font-size: 24px;
-  }
-
-  .product-header p {
-    font-size: 14px;
-  }
-
-  .product-section,
-  .second {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .product-image,
-  .second-image {
-    max-width: 300px;
-    margin: auto;
-  }
-
-  .info-card {
-    min-height: auto;
-  }
+.ing-dose {
+  color: var(--primary);
+  font-weight: 600;
+  white-space: nowrap;
 }
 
+/* Instructions box */
+.ifu {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background-color: var(--soft);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.ifu > i {
+  color: var(--accent);
+  font-size: 22px;
+  margin-top: 3px;
+}
+
+.ifu h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.info-card .ifu p {
+  margin: 0;
+}
+
+/* =========================================================
+   WhatsApp
+========================================================= */
 .whatsapp-btn {
   position: fixed;
-
   right: 25px;
   bottom: 55px;
-
   width: 55px;
   height: 55px;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   border-radius: 50%;
-
   background-color: #25d366;
-  color: white;
-
+  color: #fff;
   font-size: 28px;
-
   text-decoration: none;
-
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-
   transition: 0.3s;
-
   z-index: 1000;
 }
 
 .whatsapp-btn:hover {
-  color: white;
+  color: #fff;
   transform: scale(1.1);
 }
 
+/* =========================================================
+   Footer
+========================================================= */
 footer {
-  background-color: #252525;
-
+  background-color: var(--deep);
   padding: 25px 0;
+  margin-top: 25px;
 }
 
 .footer-content {
   display: flex;
-
   align-items: center;
   justify-content: space-between;
-
   gap: 20px;
 }
 
 .footer-brand {
   display: flex;
   align-items: center;
-
   gap: 10px;
-
-  color: white;
-
+  color: #fff;
   font-size: 13px;
 }
 
@@ -290,32 +466,119 @@ footer {
 }
 
 .footer-links {
-  display: flex;
   gap: 20px;
 }
 
-.footer-links a {
-  color: white;
-
+.footer-links a,
+.social-links a {
+  color: #fff;
   text-decoration: none;
-
-  font-size: 13px;
-
   transition: 0.3s;
 }
 
-.footer-links a:hover {
-  color: #f3616e;
+.footer-links a {
+  font-size: 13px;
 }
 
 .social-links a {
-  color: white;
-
   font-size: 22px;
-
-  transition: 0.3s;
 }
 
+.footer-links a:hover,
 .social-links a:hover {
-  color: #f3616e;
+  color: var(--accent);
+}
+
+/* =========================================================
+   Tablet (768px +)
+========================================================= */
+@media (min-width: 768px) {
+  .logo-pic {
+    width: 60px;
+  }
+
+  .brand-name {
+    font-size: 26px;
+  }
+
+  .brand-tag {
+    font-size: 13px;
+  }
+
+  .block {
+    padding: 50px 0;
+  }
+
+  .hero-main {
+    font-size: 52px;
+  }
+
+  .hero-line {
+    font-size: 20px;
+  }
+
+  .info-card {
+    padding: 28px;
+  }
+
+  .info-card p {
+    font-size: 15px;
+  }
+}
+
+/* =========================================================
+   Desktop (992px +)
+========================================================= */
+@media (min-width: 992px) {
+  .hero-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 60px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+    text-align: left;
+  }
+
+  .hero-title,
+  .chips {
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .hero-main {
+    font-size: 64px;
+  }
+
+  .hero-line {
+    font-size: 22px;
+  }
+
+  .hero-sub {
+    font-size: 15px;
+  }
+
+  .hero-img {
+    width: 340px;
+  }
+
+  .feature-row {
+    grid-template-columns: 1.7fr 1fr;
+    gap: 40px;
+  }
+
+  .ing-row {
+    grid-template-columns: 1.6fr 0.8fr;
+    gap: 40px;
+  }
+
+  .side-img,
+  .ing-img {
+    max-width: none;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1100px;
+  }
 }

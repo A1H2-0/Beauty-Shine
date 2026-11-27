@@ -3,6 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="HIGH CELL PRP - platelet-rich plasma system by Biocosmo."
+    />
+    <title>HIGH CELL PRP | Biocosmo</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="matrials/logo/biocosmo-icon-b.svg"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
@@ -14,269 +31,284 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
     <link rel="stylesheet" href="./HIGH-CELL-PRP.css" />
-    <title>HIGH CELL PRP</title>
   </head>
+
   <body>
-    <header class="col-12">
-      <div class="container d-flex justify-content-center align-items-center">
-        <div class="logo">
+    <!-- ================= HEADER ================= -->
+    <header class="site-header">
+      <div class="container d-flex align-items-center">
+        <a href="index.html#home" class="brand">
           <img
-            src="./matrials/logo/12292024125142677145dee8449.png"
-            alt="Logo"
+            src="./matrials/logo/biocosmo-icon-b.svg"
+            alt="Biocosmo logo"
             class="logo-pic"
           />
-        </div>
-        <div class="name">
-          <h1>Biocosmo</h1>
-          <h3>SKIN CARE</h3>
-        </div>
+          <div class="name">
+            <span class="brand-name">Biocosmo</span>
+            <span class="brand-tag">SKIN CARE</span>
+          </div>
+        </a>
 
-        <nav class="ms-auto d-none d-lg-flex gap-4">
-          <a href="./index.html">Home</a>
-          <a href="./index.html">About</a>
-          <a href="./index.html">Contact Us</a>
+        <nav class="desktop-nav ms-auto d-none d-lg-flex">
+          <a href="index.html#home">Home</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#contact">Contact Us</a>
         </nav>
-        <i
+
+        <button
+          class="menu-btn ms-auto d-lg-none"
+          type="button"
           data-bs-toggle="offcanvas"
-          data-bs-target="#offcanvasExample"
-          class="fa-solid fa-bars ms-auto d-lg-none"
-          style="color: #d77b82"
-        ></i>
+          data-bs-target="#menu"
+          aria-label="Open menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
       </div>
-      <!-- ------------------------offcanvas---------------------------- -->
-      <div
-        class="offcanvas offcanvas-start bg-danger-subtle"
-        tabindex="-1"
-        id="offcanvasExample"
-        aria-labelledby="offcanvasExampleLabel"
-      >
-        <div class="offcanvas-header">
-          <button
-            type="button"
-            class="btn-close"
-            data-bs-dismiss="offcanvas"
-            aria-label="Close"
-          ></button>
-        </div>
-        <div class="offcanvas-body">
-          <div>
-            <div class="logo">
-              <img
-                src="./matrials/logo/12292024125142677145dee8449.png"
-                alt="Logo"
-                class="logo-pic"
-              />
-            </div>
-            <div class="name">
-              <h1>Biocosmo</h1>
-              <h3>SKIN CARE</h3>
-            </div>
-          </div>
-          <hr />
-          <div>
-            <div class="offcanvas-content d-flex flex-column a-offcanvas-style">
-              <a href="./index.html">Home</a>
-              <hr />
-              <a href="./index.html">About</a>
-              <hr />
-              <a href="./index.html">Contact Us</a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <!-- ------------------------end-offcanvas------------------------------- -->
     </header>
 
-    <section class="hero-section">
-      <div
-        class="container d-flex flex-column align-items-center justify-content-center gap-5"
-      >
-        <div class="head d-flex justify-content-center">
-          <h2>HIGH CELL PRP</h2>
+    <!-- ================= MOBILE MENU ================= -->
+    <div
+      class="offcanvas offcanvas-start offcanvas-menu"
+      tabindex="-1"
+      id="menu"
+      aria-label="Menu"
+    >
+      <div class="offcanvas-header">
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="mobile-nav d-flex flex-column">
+          <a href="index.html#home">Home</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#contact">Contact Us</a>
         </div>
-        <div
-          class="group d-flex flex-column justify-content-center align-items-center gap-5 flex-lg-row"
-        >
-          <div class="text d-flex flex-column gap-4">
-            <h4>HIGH CELL PRP</h4>
-            <h6>What is HIGH CELL PRP</h6>
-            <p>
-              HIGH CELL PRP : is a simple and efficient technique. Platelets in
-              your own blood are being concentrated in a clear plasma.
-              <br />
-              When this <br />
-              plasma is injected into your tissue, a high amount of growth
-              factors are released to stimulate soft tissue regeneration. HIGH
-              CELL PRP : no need for chemical activation, it uses the patient's
-              own collagen for bioactivation. HIGH CELL PRP :is a revolutionary
-              repair system that uses the body's own growth factors helping the
-              tissue to repair and regenerate itself.
-            </p>
-          </div>
-          <img src="./matrials/products/high cell prp.png" alt="" />
-          <div
-            class="content d-flex flex-column justify-content-center align-items-center gap-3"
+      </div>
+    </div>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 class="hero-title">
+            <span class="hero-main">High Cell</span>
+            <span class="hero-prp">PRP</span>
+          </h1>
+          <p class="hero-sub">Platelet-Rich Plasma</p>
+
+          <ul class="chips">
+            <li>
+              <a href="#derma"
+                ><i class="fa-solid fa-wand-magic-sparkles"></i> Dermatology</a
+              >
+            </li>
+            <li>
+              <a href="#ortho"><i class="fa-solid fa-bone"></i> Orthopaedics</a>
+            </li>
+            <li>
+              <a href="#obstetrics"
+                ><i class="fa-solid fa-person-pregnant"></i> Obstetrics</a
+              >
+            </li>
+          </ul>
+
+          <a
+            href="https://wa.me/966540614846"
+            class="hero-btn"
+            target="_blank"
+            rel="noopener"
           >
-            <img src="./matrials/pics/prp-girl.png" alt="" />
+            <i class="fa-brands fa-whatsapp"></i> Inquire on WhatsApp
+          </a>
+        </div>
+
+        <div class="hero-img">
+          <img
+            src="./matrials/products/high cell prp.png"
+            alt="HIGH CELL PRP tubes"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHAT IS ================= -->
+    <section class="block">
+      <div class="container">
+        <div class="feature-row">
+          <div class="info-card">
+            <h2 class="card-title">
+              <span class="card-icon"><i class="fa-solid fa-droplet"></i></span>
+              What is HIGH CELL PRP
+            </h2>
             <p>
-              Shift your age's Clock bac Restore your youth Renew your skin
-              totally
+              HIGH CELL PRP: is a simple and efficient technique. Platelets in
+              your own blood are being concentrated in a clear plasma. When this
+              plasma is injected into your tissue, a high amount of growth
+              factors are released to stimulate soft tissue regeneration.
+            </p>
+            <p>
+              HIGH CELL PRP: no need for chemical activation, it uses the
+              patient's own collagen for bioactivation.
+            </p>
+            <p>
+              HIGH CELL PRP: is a revolutionary repair system that uses the
+              body's own growth factors helping the tissue to repair and
+              regenerate itself.
             </p>
           </div>
+
+          <figure class="photo-card">
+            <img
+              src="./matrials/pics/prp-girl.png"
+              alt="HIGH CELL PRP"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>Shift your age's clock back</span>
+              <span>Restore your youth</span>
+              <span>Renew your skin totally</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section class="section-2 col-12">
-      <div class="container d-none d-lg-flex">
-        <div class="row">
-          <div class="col-4">
-            <div class="text-content h-100">
-              <h3>
-                Advantages of HIGH CELL PRP in Dermatology & Aesthetic Medicine
-              </h3>
-              <p>
-                HIGH CELL PRP : contains high platelets count concentration up
-                to 1,000,000 μl in addition to, 5 - 6 cc of plasma total volume
-                that enough for face, hair, hand treatment. HIGH CELL PRP : does
-                not contain detectable red blood cells, which have been shown to
-                significantly decrease fibroblast proliferation and augment
-                apoptosis in vitro. HIGH CELL PRP: stimulates Skin rejuvenation,
-                effective for Antiwrinkles under and around the eyes that are
-                difficult to treat by conventional rejuvenation therapy. HIGH
-                CELL PRP : is effective for treating acne scars,burn scars, and
-                wound scars old or new. HIGH CELL PRP : treats saggy skin, eye
-                bags, neck, back of the hand wrinkles, and stretch marks HIGH
-                CELL PRP: has also been effectively used as a natural hair
-                therapy,hair regrowth,hair thickening and anti hair loss. HIGH
-                CELL PRP: is being used synergistically with fractional radio
-                frequency, peels, or any other anti-ageing treatment.
-              </p>
-            </div>
-          </div>
-          <div class="col-4">
-            <div class="text-content h-100">
-              <h3>Advantages of HIGH CELL PRP in Orthopaedics Medicine</h3>
-              <p>
-                HIGH CELL PRP: an effective treatment option to rid yourself of
-                a chronic, painful injury. HIGH CELL PRP :Stimulates new growth
-                of tendon cells and Attracts healing cells to tendon tissues
-                that have deteriorated. HIGH CELL PRP eliminate the need of
-                surgical repair or ongoing use of pain medications. HIGH CELL
-                PRP : enhances, athletes getting back to competition quicker, em
-                ployees can return to work sooner and the average person can
-                return to his or her daily activities faster.
-              </p>
-            </div>
-          </div>
-          <div class="col-4">
-            <div class="text-content h-100">
-              <h3>Advantages of HIGH CELL PRP in Obstetrics Medicine</h3>
-              <p>
-                HIGH CELL PRP :used in O-Shot therapy technique by using growth
-                factors from a woman's own blood plasma to stimulate vaginal and
-                clitoral rejuvenation and can help female reach orgasm and
-                ejaculation. HIGH CELL PRP : used to make tightening, lifting,
-                whitening and rejuvenation of female vagina and whole pubic
-                area. HIGH CELL PRP :is useful in incontinence improvement.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    <!-- ================= ADVANTAGES ================= -->
+    <section class="block pt-0">
+      <div class="container">
+        <h2 class="section-title">Advantages of HIGH CELL PRP</h2>
 
-    <!-- ------------------------------------ -->
-    <section class="section-2">
-      <div class="container d-flex flex-column gap-3 d-lg-none">
-        <div class="col-12">
-          <div class="text-content h-100">
-            <h3>
-              Advantages of HIGH CELL PRP in Dermatology & Aesthetic Medicine
+        <div class="grid-3">
+          <div class="info-card" id="derma">
+            <h3 class="card-title">
+              <span class="card-icon"
+                ><i class="fa-solid fa-wand-magic-sparkles"></i
+              ></span>
+              Dermatology &amp; Aesthetic Medicine
             </h3>
-            <p>
-              HIGH CELL PRP : contains high platelets count concentration up to
-              1,000,000 μl in addition to, 5 - 6 cc of plasma total volume that
-              enough for face, hair, hand treatment. HIGH CELL PRP : does not
-              contain detectable red blood cells, which have been shown to
-              significantly decrease fibroblast proliferation and augment
-              apoptosis in vitro. HIGH CELL PRP: stimulates Skin rejuvenation,
-              effective for Antiwrinkles under and around the eyes that are
-              difficult to treat by conventional rejuvenation therapy. HIGH CELL
-              PRP : is effective for treating acne scars,burn scars, and wound
-              scars old or new. HIGH CELL PRP : treats saggy skin, eye bags,
-              neck, back of the hand wrinkles, and stretch marks HIGH CELL PRP:
-              has also been effectively used as a natural hair therapy,hair
-              regrowth,hair thickening and anti hair loss. HIGH CELL PRP: is
-              being used synergistically with fractional radio frequency, peels,
-              or any other anti-ageing treatment.
-            </p>
+            <ul class="adv-list">
+              <li>
+                Contains high platelets count concentration up to 1,000,000 μl,
+                in addition to 5 - 6 cc of plasma total volume that is enough
+                for face, hair and hand treatment.
+              </li>
+              <li>
+                Does not contain detectable red blood cells, which have been
+                shown to significantly decrease fibroblast proliferation and
+                augment apoptosis in vitro.
+              </li>
+              <li>
+                Stimulates skin rejuvenation, effective for anti-wrinkles under
+                and around the eyes that are difficult to treat by conventional
+                rejuvenation therapy.
+              </li>
+              <li>
+                Is effective for treating acne scars, burn scars, and wound
+                scars, old or new.
+              </li>
+              <li>
+                Treats saggy skin, eye bags, neck, back of the hand wrinkles,
+                and stretch marks.
+              </li>
+              <li>
+                Has also been effectively used as a natural hair therapy, hair
+                regrowth, hair thickening and anti hair loss.
+              </li>
+              <li>
+                Is being used synergistically with fractional radio frequency,
+                peels, or any other anti-ageing treatment.
+              </li>
+            </ul>
           </div>
-        </div>
-        <div class="col-12">
-          <div class="text-content h-100">
-            <h3>Advantages of HIGH CELL PRP in Orthopaedics Medicine</h3>
-            <p>
-              HIGH CELL PRP: an effective treatment option to rid yourself of a
-              chronic, painful injury. HIGH CELL PRP :Stimulates new growth of
-              tendon cells and Attracts healing cells to tendon tissues that
-              have deteriorated. HIGH CELL PRP eliminate the need of surgical
-              repair or ongoing use of pain medications. HIGH CELL PRP :
-              enhances, athletes getting back to competition quicker, em ployees
-              can return to work sooner and the average person can return to his
-              or her daily activities faster.
-            </p>
+
+          <div class="info-card" id="ortho">
+            <h3 class="card-title">
+              <span class="card-icon"><i class="fa-solid fa-bone"></i></span>
+              Orthopaedics Medicine
+            </h3>
+            <ul class="adv-list">
+              <li>
+                An effective treatment option to rid yourself of a chronic,
+                painful injury.
+              </li>
+              <li>
+                Stimulates new growth of tendon cells and attracts healing cells
+                to tendon tissues that have deteriorated.
+              </li>
+              <li>
+                Eliminates the need of surgical repair or ongoing use of pain
+                medications.
+              </li>
+              <li>
+                Enhances athletes getting back to competition quicker, employees
+                can return to work sooner and the average person can return to
+                his or her daily activities faster.
+              </li>
+            </ul>
           </div>
-        </div>
-        <div class="col-12">
-          <div class="text-content h-100">
-            <h3>Advantages of HIGH CELL PRP in Obstetrics Medicine</h3>
-            <p>
-              HIGH CELL PRP :used in O-Shot therapy technique by using growth
-              factors from a woman's own blood plasma to stimulate vaginal and
-              clitoral rejuvenation and can help female reach orgasm and
-              ejaculation. HIGH CELL PRP : used to make tightening, lifting,
-              whitening and rejuvenation of female vagina and whole pubic area.
-              HIGH CELL PRP :is useful in incontinence improvement.
-            </p>
+
+          <div class="info-card" id="obstetrics">
+            <h3 class="card-title">
+              <span class="card-icon"
+                ><i class="fa-solid fa-person-pregnant"></i
+              ></span>
+              Obstetrics Medicine
+            </h3>
+            <ul class="adv-list">
+              <li>
+                Used in O-Shot therapy technique by using growth factors from a
+                woman's own blood plasma to stimulate vaginal and clitoral
+                rejuvenation and can help female reach orgasm and ejaculation.
+              </li>
+              <li>
+                Used to make tightening, lifting, whitening and rejuvenation of
+                female vagina and whole pubic area.
+              </li>
+              <li>Is useful in incontinence improvement.</li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- ================= WHATSAPP =================
     <a
       href="https://wa.me/966540614846"
       class="whatsapp-btn"
       target="_blank"
+      rel="noopener"
       aria-label="Contact us on WhatsApp"
     >
       <i class="fa-brands fa-whatsapp"></i>
-    </a>
+    </a> -->
 
+    <!-- ================= FOOTER ================= -->
     <footer>
       <div class="container footer-content">
         <div class="footer-brand">
-          <img
-            src="./matrials/logo/12292024125142677145dee8449.png"
-            alt="Biocosmo"
-          />
-
+          <img src="./matrials/logo/biocosmo-icon-b.svg" alt="Biocosmo" />
           <span>Biocosmo Skin Care</span>
         </div>
 
         <div class="footer-links d-none d-md-flex">
-          <a href="index.html">Home</a>
-          <a href="index.html">About Us</a>
-          <a href="index.html">Contact Us</a>
+          <a href="index.html#home">Home</a>
+          <a href="index.html#about">About Us</a>
+          <a href="index.html#contact">Contact Us</a>
         </div>
 
         <div class="social-links">
-          <a href="#" aria-label="Facebook">
-            <i class="fa-brands fa-facebook"></i>
-          </a>
+          <a href="#" aria-label="Facebook"
+            ><i class="fa-brands fa-facebook"></i
+          ></a>
         </div>
       </div>
     </footer>
+
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
