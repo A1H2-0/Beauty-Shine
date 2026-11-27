@@ -303,15 +303,62 @@
               Our team is always available to assist you.
             </p>
 
-            <form>
-              <input type="text" name="name" placeholder="Name" required />
-              <input type="email" name="email" placeholder="Email" required />
-              <input type="tel" name="phone" placeholder="Phone" />
+            <form id="contact-form">
+              <!-- Web3Forms -->
+              <input
+                type="hidden"
+                name="access_key"
+                value="f4554821-6510-4885-ba7e-93b2d45a3fd0"
+              />
+              <input
+                type="hidden"
+                name="subject"
+                value="New message from Biocosmo website"
+              />
+              <input type="hidden" name="from_name" value="Biocosmo Website" />
+              <!-- حماية من البوتات: لازم يفضل مخفي -->
+              <input
+                type="checkbox"
+                name="botcheck"
+                style="display: none"
+                tabindex="-1"
+                autocomplete="off"
+              />
+
+              <input
+                type="text"
+                name="name"
+                placeholder="Name"
+                aria-label="Name"
+                required
+              />
+              <input
+                type="email"
+                name="email"
+                placeholder="Email"
+                aria-label="Email"
+                required
+              />
+              <input
+                type="tel"
+                name="phone"
+                placeholder="Phone"
+                aria-label="Phone"
+              />
               <textarea
                 name="message"
                 placeholder="Enter your message"
+                aria-label="Message"
                 rows="6"
+                required
               ></textarea>
+
+              <p
+                id="form-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+              ></p>
               <button type="submit" class="send-btn">Send</button>
             </form>
           </div>
@@ -361,5 +408,49 @@
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
+    <!-- Contact form (Web3Forms) -->
+    <script>
+      const form = document.getElementById("contact-form");
+      const statusBox = document.getElementById("form-status");
+      const submitBtn = form.querySelector(".send-btn");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending...";
+        statusBox.className = "form-status";
+        statusBox.textContent = "";
+
+        try {
+          const res = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Accept: "application/json",
+            },
+            body: JSON.stringify(Object.fromEntries(new FormData(form))),
+          });
+          const data = await res.json();
+
+          if (res.ok && data.success) {
+            statusBox.textContent =
+              "Thank you! Your message has been sent. We will contact you soon.";
+            statusBox.classList.add("success");
+            form.reset();
+          } else {
+            throw new Error(data.message || "Request failed");
+          }
+        } catch (err) {
+          statusBox.textContent =
+            "Something went wrong. Please try again or contact us on WhatsApp.";
+          statusBox.classList.add("error");
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+        }
+      });
+    </script>
   </body>
 </html>
